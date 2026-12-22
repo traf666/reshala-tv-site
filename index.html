@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Решала ТВ / Reshala TV</title>
+  <meta name="description" content="Бесплатное приложение для Android TV · Free Android TV App">
+  <meta property="og:title" content="Решала ТВ / Reshala TV">
+  <meta property="og:description" content="Бесплатное приложение для Android TV без рекламы и платных функций. Free Android TV app with no ads and no paid features.">
+  <meta property="og:image" content="https://traf666.github.io/reshala-tv-site/icon.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #141923;
+      --surface-soft: #1a2130;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #eef2f7;
+      --muted: #9aa6b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --accent-glow: rgba(59, 130, 246, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background:
+        radial-gradient(900px 480px at 50% -120px, rgba(59, 130, 246, 0.16), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 780px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px 36px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+
+    .logo {
+      width: 76px;
+      height: 76px;
+      border-radius: 18px;
+      flex-shrink: 0;
+      display: block;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      background: var(--surface-soft);
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(24px, 4vw, 32px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      margin: 0;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+
+    .lang-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 22px 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #93c5fd;
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid rgba(59, 130, 246, 0.28);
+      border-radius: 999px;
+      padding: 3px 10px;
+      margin-bottom: 12px;
+    }
+
+    .lang-box p {
+      margin: 0 0 12px;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .lang-box p.note {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 14px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      box-shadow: 0 10px 28px var(--accent-glow);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    footer {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 680px) {
+      .card {
+        padding: 28px 20px;
+        border-radius: 20px;
+      }
+
+      .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        margin-bottom: 24px;
+      }
+
+      .logo {
+        width: 64px;
+        height: 64px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-bottom: 24px;
+      }
+
+      .btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <header class="header">
+        <img class="logo" src="icon.png" alt="Решала ТВ / Reshala TV" width="76" height="76">
+        <div>
+          <h1>Решала ТВ / Reshala TV</h1>
+          <p class="subtitle">Бесплатное приложение для Android TV · Free Android TV App</p>
+        </div>
+      </header>
+
+      <div class="grid">
+        <article class="lang-box" lang="ru">
+          <span class="badge">Русский</span>
+          <p>Решала ТВ — бесплатная программа для телевизоров и приставок на Android TV (Android 7.0+). Удобный интерфейс для пульта ДУ, профили и детский режим, закладки и история, управление с телефона в домашней сети, резервная копия настроек. Без рекламы и без платных функций.</p>
+          <p class="note">Поддержка разработки полностью добровольная и безвозмездная: она ничего не открывает и не даёт привилегий или услуг — все возможности программы одинаково доступны всем.</p>
+        </article>
+
+        <article class="lang-box" lang="en">
+          <span class="badge">English</span>
+          <p>Reshala TV is a free Android TV application (Android 7.0+) built for TV remote navigation. It includes user profiles and kids mode, bookmarks and history, local phone companion control, and settings backup. No ads and no paid features.</p>
+          <p class="note">Supporting development is completely voluntary and optional: it does not unlock any features, privileges, or services — all app features remain free for everyone.</p>
+        </article>
+      </div>
+
+      <div class="actions">
+        <a class="btn" href="https://app.lava.top/reshala-tv" rel="noopener noreferrer">Поддержать на Lava.top / Support on Lava.top</a>
+      </div>
+    </section>
+
+    <footer>Решала ТВ / Reshala TV · Android TV 7.0+</footer>
+  </main>
+</body>
+</html>
